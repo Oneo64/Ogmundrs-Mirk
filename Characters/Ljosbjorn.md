@@ -82,6 +82,11 @@ Ljósbjǫrn's love languages are physical touch and acts of service, and he usua
 
 Despite their marriage being very affectionate, it is also very private since they don't mention it often, and public displays of affection from them are very rare.
 
+### Kjalvǫr
+[*See: Kjalvor.md*](Kjalvor.md)
+
+Kjalvǫr is Ljósbjǫrn's beloved daughter. Ljósbjǫrn is just as protective of her as he is of Rúna. Despite wanting her to live without worry, he is considering the idea of teaching her combat so that she can defend herself.
+
 ### Alfarr
 [*See: Alfarr.md*](Alfarr.md)
 

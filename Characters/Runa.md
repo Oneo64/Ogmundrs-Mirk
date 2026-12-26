@@ -59,6 +59,11 @@ Sometimes, Rúna gets frustrated with some of Ljósbjǫrn's tendencies, especial
 
 Despite their marriage being very affectionate, it is also very private since they don't mention it often, and public displays of affection from them are very rare.
 
+### Kjalvǫr
+[*See: Kjalvor.md*](Kjalvor.md)
+
+Kjalvǫr is Rúna's beloved daughter. Rúna currently looks after her and is teaching her woodcarving. But since Kjalvǫr is young, Rúna just lets Kjalvǫr watch her carve wood.
+
 ### Gunnarr
 [*See: Gunnarr.md*](Gunnarr.md)
 
