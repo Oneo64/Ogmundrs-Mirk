@@ -62,7 +62,7 @@ Despite their marriage being very affectionate, it is also very private since th
 ### Gunnarr
 [*See: Gunnarr.md*](Gunnarr.md)
 
-Rúna thinks Gunnarr is a genuinely good person and considers him a friend. She doesn't know about his crush.
+Knowing Gunnarr's past crush on her, Rúna would become awkward in his presence and might even feel guilty.
 
 ### Example dialogue
 #### Main story

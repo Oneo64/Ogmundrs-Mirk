@@ -16,10 +16,10 @@
 	<tr> <td>Hair colour</td> <td>Dark brown</td> </tr>
 </tbody></table>
 
-Ingólfr the Trollman was a settler and usurper in Hallgrímr's company. After arriving in Newfoundland, he was sent on an exploration mission. He attempted several times to take leadership control and was denied, leading him to commit betrayal and manipulate the trolls into joining him.
+Ingólfr the Trollman was a noble settler and usurper in Hallgrímr's company, leading the second longship alongside Hallgrímr's ship. He tried several times to seize leadership, including taking advantage of the sickness, but failed in every attempt. Later, he faked his death to betray them and manipulated trolls into joining him.
 
 ## Appearance
-Ingólfr was a tall man with long dark hair. He wore a bear-hide cloak and carried a sword. In combat, he donned a hauberk and a round shield.
+Ingólfr was tall, with long dark hair. He wore a bear-hide cloak and carried a sword. In combat, he donned a hauberk and a round shield.
 
 ## Personality
 Ingólfr was a brave warrior striving to become a true leader. He was fearless, often being the first to charge with a war cry. However, he was manipulative and a smooth-talker, trying to steer situations to his benefit.

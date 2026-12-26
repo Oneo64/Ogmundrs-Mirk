@@ -87,6 +87,16 @@ Despite their marriage being very affectionate, it is also very private since th
 
 Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being his only living brother, he is more willing to rely on him even when he knows about his brother's cowardice. He remains as emotionally guarded as he would be with other strangers, although he does become more talkative with him.
 
+### Aðalgeirr
+[*See: Adalgeirr.md*](Adalgeirr.md)
+
+Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫrn now sees him as an intimidating figure and avoids him. Even after his father's mockery, he doesn't harbour any hatred against him. However, he doesn't feel any affection or camaraderie towards him. He doesn't like to talk about him.
+
+### Úlfnir
+[*See: Ulfnir.md*](Ulfnir.md)
+
+Úlfnir is Ljósbjǫrn's late eldest brother who was slain in battle. He doesn't like to talk about him.
+
 ### Example dialogues
 #### Main story
 - "Vér erum í nánd."
@@ -152,13 +162,15 @@ Ljósbjǫrn can play Veldistafl, a 2-player strategy board game.
 ### Early Life
 Ljósbjǫrn was born to a family of farmer-warriors on the 2nd of December in Álhringr, a southern Icelandic village. He was the second-born son of Aðalgeirr and Mjaðveig. During most of his childhood, he was emotionally neglected in favour of his two brothers. Úlfnir, his eldest brother, was the heir of the family. Alfarr, his youngest, was both very handsome and charming.
 
+Ljósbjǫrn had always looked up to Aðalgeirr as a wise figure. He had also looked up to Úlfnir not as an example, but as someone he could have been. Even when they were taught combat, he would train harder and more enthusiastically to try to match his elder brother's popularity. Of course, that never happened.
+
 Because of his neglect, he was once an attention-seeking delinquent and developed a close brotherly bond with Alfarr, who would often accompany him in mischief. He would sneak into the blacksmith workshop of his neighbour, Kolbrandr, just to see what was in there and mess with his tools. During winter, he would throw snowballs at the cows of local farmers.
 
 However, he wasn't always ignored. He would often play sword-fighting with his brothers by using sticks as mock swords. Once, he fell down a rough hill in a freak accident and scarred both of his knees. He also found out that he wasn't quite fond of the smell of flowers, which made his nose scrunch up every time he tried to smell them.
 
-During a stroll in the forest one day, he saw a pretty girl by the river (who was Rúna) and developed a short-lived crush on her. He was scolded by Mjaðveig when he came back, saying that the girl could have been a forest elf. He cannot remember much about his encounter, except that he saw a pretty girl by the forest river and was scolded by his mother for it.
+One of his happiest moments is from his late teens, when his father first decided to teach him how to hunt deer in the wilderness, along with other things such as spear-throwing. To this day, even the first time going out into the forest with his father is a vivid memory.
 
-One of his happiest moments is from his late teens, when his father first decided to teach him how to hunt deer in the wilderness, along with other things such as spear-throwing. To this day, even the first time of going out into the forest with his father is a vivid memory.
+Although he was not a flirt, Rúna was his childhood crush and his neighbour. Once, he told his mother about her and was dismissed, leaving him hurt. Because of this, he did not pursue her and actually avoided her until he eventually lost interest.
 
 Ljósbjǫrn witnessed the moment when his father passed his sword to Úlfnir, the oldest brother in the family. Guðormr, his paternal grandfather, first acquired it after returning from a Viking raid in northern Scotland and passed it down to Aðalgeirr before death. Úlfnir proudly carried his inherited sword in public whenever he could. Ljósbjǫrn envied him because of his inheritance.
 
@@ -176,7 +188,7 @@ Sadly, the people called Ljósbjǫrn a coward and a dishonourable man for fleein
 Nowadays, he can only recall vague details about what happened during the Viking raid. For example, he knows that his brother was killed by the raiders but doesn't know exactly how.
 
 ### Marriage
-After marrying his wife, Ljósbjǫrn had a daughter named Kjalvǫr. Because his wife began to prefer staying at home, he took on the responsibility of selling her craft in the local marketplace.
+After marrying Rúna, Ljósbjǫrn had a daughter named Kjalvǫr. Because his wife began to prefer staying at home, he took on the responsibility of selling her craft in the local marketplace.
 
 ## Name Translations
 - **Younger Futhark:** ᛚᛁᚢᛋᛒᛁᚬᚱᚾ
