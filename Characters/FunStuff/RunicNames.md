@@ -25,7 +25,7 @@
 	<tr> <td>Randúlfr</td> <td>ᚱᚬᚾᛏᚢᛚᚠᚱ</td> <td>ᚱᚨᚾᛞᚢᛚᚠᚱ</td> <td>Shield Rim's Wolf</td> </tr>
 	<tr> <td>Rúna</td> <td>ᚱᚢᚾᛅ</td> <td>ᚱᚢᚾᚨ</td> <td>Secret Runes</td> </tr>
 	<tr> <td>Sága</td> <td>ᛋᚬᚴᛅ</td> <td>ᛊᚨᚷᚨ</td> <td>Story</td> </tr>
-	<tr> <td>Stafnir</td> <td>ᛋᛏᛅᚠᚾᛁᚱ</td> <td>ᛊᛏᚨᚠᚾᛁᚱ</td> <td>The One with the Staves</td> </tr>
+	<tr> <td>Stafinir</td> <td>ᛋᛏᛅᚠᛁᚾᛁᚱ</td> <td>ᛊᛏᚨᚠᛁᚾᛁᚱ</td> <td>The One with the Staves</td> </tr>
 	<tr> <td>Úlfnir</td> <td>ᚢᛚᚠᚾᛁᚱ</td> <td>ᚢᛚᚠᚾᛁᚱ</td> <td>The Wolfish One</td> </tr>
 	<tr> <td>Unnþóra</td> <td>ᚢᚾᚦᚢᚱᛅ</td> <td>ᚢᚾᚦᛟᚱᚨ</td> <td>Feminine form of Unnþórr, meaning Wave Thor</td> </tr>
 	<tr> <td>Váli</td> <td>ᚢᚬᛚᛁ</td> <td>ᚹᚨᛚᛁ</td> <td>Comes from Váli, the son of Odin</td> </tr>
