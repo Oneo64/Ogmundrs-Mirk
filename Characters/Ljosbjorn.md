@@ -183,7 +183,7 @@ Because of his inaction, he was attacked by surprise by two Vikings (one of them
 
 Finally, he tripped over a small indent and landed on the ground. As the warrior raised his weapon, Alfarr barged into the fight and slammed himself into the warrior. Taking this opportunity to save his life, he scrambled to his feet, grabbed the upper half of his broken spear, and fled into the forest. He spent the entire night there, only returning to the village once he realised the battle was over.
 
-Sadly, the people called Ljósbjǫrn a coward and a dishonourable man for fleeing battle. Now that Úlfnir was dead, even his father spited him as the sword was passed down to him. Alfarr and Mjaðveig were more sympathetic and did not call him those things.
+Sadly, the people called Ljósbjǫrn a coward and a disgrace for fleeing battle. Even his father, who grieved Úlfnir's death, spurned him as the sword was passed down to him. Alfarr and Mjaðveig were more sympathetic and did not call him those things.
 
 Nowadays, he can only recall vague details about what happened during the Viking raid. For example, he knows that his brother was killed by the raiders but doesn't know exactly how.
 
