@@ -5,8 +5,8 @@
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Runa/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
 	<tr> <td>Alignment</td> <td>Neutral Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Woodcarver<br>Farmer <i>(occasional)</i><br>Merchant <i>(retired)</i><br>Settler <i>(former)</i></td> </tr>
-	<tr> <td>Hobbies</td> <td>Carving<br>Exploring<br>Stargazing</td> </tr>
+	<tr> <td>Occupation</td> <td>Farmer<br>Woodcarver<br>Merchant <i>(retired)</i><br>Settler <i>(former)</i></td> </tr>
+	<tr> <td>Hobbies</td> <td>Carving<br>Herbalism<br>Stargazing</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>22 <i>(before story)</i><br>23 <i>(after story)</i><br>35 <i>(current)</i></td> </tr>
 	<tr> <td>Birthday</td> <td>March 14, AD 920</td> </tr>
@@ -22,7 +22,7 @@
 	<tr> <td>Eye color</td> <td>Pale green</td> </tr>
 </tbody></table>
 
-Rúna is an artisan who makes wooden ornamentation and is also an occasional farmer. She was a settler who travelled to Newfoundland under Hallgrímr's command and was once a merchant.
+Rúna is an artisan who carves wooden ornamentation. She is also a farmer and a herbalist. She was a settler who travelled to Newfoundland under Hallgrímr's command and was once a merchant.
 
 ## Appearance
 Rúna is a young woman with long wavy light-brunette hair, green wide-set eyes, freckles that were faded from age, and thin lips that are lightly curved. Her face is often soft and distant when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
