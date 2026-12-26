@@ -92,6 +92,8 @@ Kjalvǫr is Ljósbjǫrn's beloved daughter. Ljósbjǫrn is just as protective of
 
 Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being his only living brother, he is more willing to rely on him even when he knows about his brother's cowardice. He remains as emotionally guarded as he would be with other strangers, although he does become more talkative with him.
 
+Over the years, Alfarr has pursued a martial life as a housecarl, while Ljósbjǫrn pursued an agricultural life. Because of the difference in social class, the two brothers' childhood bond slowly diminished, leaving Ljósbjǫrn only intimidated by Alfarr's social advantage.
+
 ### Aðalgeirr
 [*See: Adalgeirr.md*](Adalgeirr.md)
 
