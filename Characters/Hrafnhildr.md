@@ -1,2 +1,2 @@
 # Hrafnhildr
-Hrafnhildr is Hallgrímr's wife.
+Hrafnhildr is Hallgrímr's wife and Valgerðr's mother.

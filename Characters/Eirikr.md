@@ -1,2 +1,2 @@
 # Eiríkr
-Eiríkr is the son of Alfarr and Sága.
+Eiríkr is the son of Alfarr and Valgerðr.

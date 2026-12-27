@@ -9,7 +9,7 @@
 	<tr> <td>Age</td> <td>45 <i>(past)</i><br>57 <i>(current)</i></td> </tr>
 	<tr> <td>Birthplace</td> <td>Álhringr, Iceland</td> </tr>
 	<tr> <td>Spouse</td> <td>Hrafnhildr</i></td> </tr>
-	<tr> <td>Children</td> <td>Sága <i>(daughter)</i></td> </tr>
+	<tr> <td>Children</td> <td>Valgerðr <i>(daughter)</i></td> </tr>
 	<tr> <th colspan=2>Physical description</th> </tr>
 	<tr> <td>Species</td> <td>Human</td> </tr>
 	<tr> <td>Gender</td> <td>Male</td> </tr>
