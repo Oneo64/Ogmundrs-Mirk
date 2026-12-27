@@ -25,7 +25,7 @@
 Rúna is an artisan who carves wooden ornamentation. She is also a farmer and a herbalist. She was a settler who travelled to Newfoundland under Hallgrímr's command and was once a merchant.
 
 ## Appearance
-Rúna is a young woman with long wavy light-brunette hair, green wide-set eyes, freckles that were faded from age, and thin lips that are lightly curved. Her face is often soft and distant when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
+Rúna is a young woman with long wavy light-brunette hair, green wide-set eyes, freckles that have faded with age, and thin lips that are lightly curved. Her face often carries a soft and open expression when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
 
 Casually, Rúna wears a blue tunic dress with red edges, some shoes, and a Mjǫllnir amulet. She carries a small knife on her belt and a pouch of random herbal stuff like leaves, petals, and sticks. When she is outside in the cold, she puts on a dull, frayed cloak fastened with two brooches.
 
