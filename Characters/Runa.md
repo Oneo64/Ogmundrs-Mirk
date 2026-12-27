@@ -33,7 +33,7 @@ Casually, Rúna wears a blue tunic dress with red edges, some shoes, and a Mjǫl
 Rúna has a long, gnarly scar across her back after being slashed by a draugr. Although she has mostly recovered, she can still feel it and would flinch if someone touched it.
 
 ## Personality
-Although Rúna is generally shy, disliking the company of strangers and getting easily flustered in bad situations, she isn't as reserved as most people expect and usually tries to avoid conflict through negotiation and verbal confrontation. She is also very brave and is willing to put herself in danger to save her loved ones.
+Rúna is generally shy, dislikes the company of strangers, and gets easily flustered in bad situations. Despite this, she is not as reserved as most people would expect, and usually avoids conflict through negotiation and verbal confrontation. She is also very brave and self-sacrificing, willing to put herself in danger to save her loved ones.
 
 Rúna is absent-minded and would space out whenever she isn't doing anything or listening to anyone. She is perfectionistic, always fretting over whether she did anything wrong and getting urges to correct people. When she gets protective, her bravery becomes arrogant and reckless.
 
