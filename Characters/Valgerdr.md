@@ -45,7 +45,7 @@ Valgerðr is convinced that Ljósbjǫrn was bewitched by elves. The belief has s
 
 ## Abilities
 ### Physicality
-Valgerðr sports a sword and shield, but she isn't a very good fighter. The only move she knows is disarming someone using her weapons.
+Valgerðr sports a sword and shield, but her combat skill is pretty average. The only move she knows is disarming someone using her weapons.
 
 ### Story-telling
 Valgerðr can tell stories as she makes them up. She can also tell them without planning any characters or storyline.
