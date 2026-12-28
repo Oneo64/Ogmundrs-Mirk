@@ -1,2 +1,2 @@
 # Freyvé
-Freyvé is one of Ragnhildr's assistants and works as a nurse. She has long blonde hair, hazel eyes, and pale skin. People have never heard her speak, but that is only because she is mute. Because she has rarely been in a meaningful conversation, she is extremely timid, prefers quiet places, and doesn't like attention.
+Freyvé is one of Ragnhildr's assistants and works as a nurse. She has long blonde hair, hazel eyes, and pale skin, and she wears a simple yellow apron dress over a linen shift. People have never heard her speak, but that is only because she is mute (physically unable to speak). Because she rarely has meaningful conversations, she is extremely timid, prefers quiet places, and doesn't like attention.
