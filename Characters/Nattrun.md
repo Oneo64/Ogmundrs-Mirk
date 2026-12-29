@@ -148,4 +148,4 @@ After marrying her husband, Náttrún had a daughter named Kjalvǫr and couldn't
 - **Japanese:** ルーナ
 
 ## Trivia
-- Náttrún's name comes from [rún](https://en.wiktionary.org/wiki/rún#Old_Norse) *("secret, rune")*, nicely fitting her curiosity for ancient mysteries and the darkness.
+- Náttrún's name comes from [nátt](https://en.wiktionary.org/wiki/nátt#Old_Norse) *("night")* + [rún](https://en.wiktionary.org/wiki/rún#Old_Norse) *("secret, rune")*.
