@@ -1,7 +1,7 @@
 # Ingólfr the Trollman
 <table align=right><tbody>
 	<tr> <th colspan=2>Ingólfr inn trǫllmaðr</th> </tr>
-	<tr> <th colspan=2>ᛁᚴᚢᛚᚠᛦ ᛁᚾ ᛏᚱᚬᛚᛘᛅᚦᛦ</th> </tr>
+	<tr> <th colspan=2>ᛁᚴᚢᛚᚠᛦ᛫ᛁᚾ᛫ᛏᚱᚬᛚᛘᛅᚦᛦ</th> </tr>
 	<tr> <td>Alignment</td> <td>Neutral Evil</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company<br>The trolls on Newfoundland</td> </tr>
 	<tr> <td>Occupation</td> <td>Usurper<br>Settler<br>Warrior</td> </tr>

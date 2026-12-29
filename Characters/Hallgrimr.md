@@ -1,7 +1,7 @@
 # Hallgrímr Stone-eye
 <table align=right><tbody>
-	<tr> <th colspan=2>Hallgrímr steinauga</th> </tr>
-	<tr> <th colspan=2>ᚼᛅᛚᚴᚱᛁᛘᛦ ᛋᛏᛅᛁᚾᛅᚢᚴᛅ</th> </tr>
+	<tr> <th colspan=2>Hafgrímr steinauga</th> </tr>
+	<tr> <th colspan=2>ᚼᛅᛚᚴᚱᛁᛘᛦ᛫ᛋᛏᛅᛁᚾᛅᚢᚴᛅ</th> </tr>
 	<tr> <td>Alignment</td> <td>Chaotic Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
 	<tr> <td>Occupation</td> <td>Chieftain of Hrafnhamarr<br>Settler <i>(former)</i></td> </tr>

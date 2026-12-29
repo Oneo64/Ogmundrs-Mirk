@@ -1,7 +1,7 @@
 # Ragnhildr the Half-giant
 <table align=right><tbody>
 	<tr> <th colspan=2>Ragnhildr in halfgýgr</th> </tr>
-	<tr> <th colspan=2>ᚱᛅᚴᚾᚼᛁᛚᛏᛦ ᛁᚾ ᚼᛅᛚᚠᚴᚢᚴᚱ</th> </tr>
+	<tr> <th colspan=2>ᚱᛅᚴᚾᚼᛁᛚᛏᛦ᛫ᛁᚾ᛫ᚼᛅᛚᚠᚴᚢᚴᛦ</th> </tr>
 	<tr> <td>Alignment</td> <td>Lawful Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
 	<tr> <td>Occupation</td> <td>Healer<br>Settler <i>(former)</i></td> </tr>
