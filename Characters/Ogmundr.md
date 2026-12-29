@@ -19,6 +19,7 @@
 Ǫgmundr the Woe-shaper was a Viking explorer who discovered Newfoundland and established Hrafnhamarr. During his stay, he was struck by an arrow in a battle with the natives of the island and was buried in a mound.
 
 ## Appearance
+While it was a draugr, Ǫgmundr was a tall, withered corpse, with greyed eyes and sparse black hair. Its face was wrinkled and bony, and its skin was dark and grey with a green tint, a result of idling inside a cold, dry tomb for decades. There was a gnarly wound in its stomach, as if someone drove a sharp object through it.
 
 Ǫgmundr wore a weak helmet that had holes in it. Under a heavy cloak, it wore a suit of old maille and grey ragged clothes. It carried a longseax and a rotten shield.
 
