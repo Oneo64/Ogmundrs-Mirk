@@ -2,7 +2,7 @@
 <table align=right><tbody>
 	<tr> <th>English</th> <th>Younger Futhark</th> <th>Elder Futhark</th> <th>Literal Meaning</th> </tr>
 	<tr> <td>Aðalgeirr</td> <td>ᛅᚦᛅᛚᚴᛅᛁᚱ</td> <td>ᚨᚦᚨᛚᚷᛖᛁᚱ</td> <td>Noble Spear</td> </tr>
-	<tr> <td>Agmundr the Terrible</td> <td>ᛅᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛅ</td> <td>ᚨᚷᛗᚢᚾᛞᚱ᛫ᚹᚨᛊᚲᚨᛈᚨᚦᚨ</td> <td>Protection of Awe</td> </tr>
+	<tr> <td>Agmundr the Terrible</td> <td>ᛅᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛁᚾ</td> <td>ᚨᚷᛗᚢᚾᛞᚱ᛫ᚹᚨᛊᚲᚨᛈᚨᚦᛁᚾ</td> <td>Protection of Awe</td> </tr>
 	<tr> <td>Alfarr</td> <td>ᛅᛚᚠᛅᚱ</td> <td>ᚨᛚᚠᚨᚱ</td> <td>Elven Army</td> </tr>
 	<tr> <td>Brandingi</td> <td>ᛒᚱᚬᚾᛏᛁᚴᛁ</td> <td>ᛒᚱᚨᚾᛞᛁᛜᚷᛁ</td> <td>Fireling</td> </tr>
 	<tr> <td>Dagnir</td> <td>ᛏᛅᚴᚾᛁᚱ</td> <td>ᛞᚨᚷᚾᛁᚱ</td> <td>The One with the Daylight</td> </tr>
