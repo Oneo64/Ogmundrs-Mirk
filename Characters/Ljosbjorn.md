@@ -3,7 +3,7 @@
 	<tr> <th colspan=2>Ljósbjǫrn inn lifandi</th> </tr>
 	<tr> <th colspan=2>ᛚᛁᚢᛋᛒᛁᚬᚱᚾ ᛁᚾ ᛚᛁᚠᚬᚾᛏᛁ</th> </tr>
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Ljosbjorn/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
-	<tr> <td>Aliases</td> <td>Big puppy <i>(by Rúna)</i><br>Cursebearer <i>(by Valgerðr)</i></td> </tr>
+	<tr> <td>Aliases</td> <td>Big puppy <i>(by Náttrún)</i><br>Cursebearer <i>(by Valgerðr)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
 	<tr> <td>Occupation</td> <td>Farmer<br>Hunter<br>Merchant<br>Settler <i>(former)</i><br>Warrior <i>(retired)</i></td> </tr>
@@ -13,7 +13,7 @@
 	<tr> <td>Birthday</td> <td>December 2, AD 916</td> </tr>
 	<tr> <td>Birthplace</td> <td>Álhringr, Iceland</td> </tr>
 	<tr> <td>Relative(s)</td> <td>Aðalgeirr <i>(father)</i><br>Mjaðveig <i>(mother)</i><br>Úlfnir <i>(deceased older brother)</i><br>Alfarr <i>(younger brother)</i></td> </tr>
-	<tr> <td>Spouse</td> <td>Rúna</td> </tr>
+	<tr> <td>Spouse</td> <td>Náttrún</td> </tr>
 	<tr> <td>Children</td> <td>Kjalvǫr <i>(daughter)</i></td> </tr>
 	<tr> <th colspan=2>Physical description</th> </tr>
 	<tr> <td>Species</td> <td>Human</td> </tr>
@@ -69,10 +69,10 @@ The presence of his loved ones comforts him greatly, leading him to cherish clos
 
 Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rarely has episodes. When he does, he's only mildly upset and has learned to calm himself down. Regardless, he still resists sharing his inner thoughts and might even refuse altogether, and he can still get irritated by the same triggers.
 
-### Rúna
-[*See: Rúna.md*](Runa.md)
+### Náttrún
+[*See: Náttrún.md*](Nattrun.md)
 
-To put it simply, Ljósbjǫrn loves Rúna very much. He associates her with home and shelter, and feels like he could truly lower his guard. Her habits and tendencies have always endeared her to him, like her fidgeting, teasing, and avoidance of cracks in the ground. Although he thinks that she can be childish, he would never compare her to someone considered younger or newer than him.
+To put it simply, Ljósbjǫrn loves Náttrún very much. He associates her with home and shelter, and feels like he could truly lower his guard. Her habits and tendencies have always endeared her to him, like her fidgeting, teasing, and avoidance of cracks in the ground. Although he thinks that she can be childish, he would never compare her to someone considered younger or newer than him.
 
 Ljósbjǫrn was once extremely protective and saw protectiveness as purely physical, which led him to overlook the possibility of mistreating her emotions. His protectiveness sometimes veered into control, where he would deliberately stop her from doing even remotely risky things. This alone has sparked several heartbreaking confrontations, resulting in promises to change himself.
 
@@ -85,7 +85,7 @@ Despite their marriage being very affectionate, it is also very private since th
 ### Kjalvǫr
 [*See: Kjalvor.md*](Kjalvor.md)
 
-Kjalvǫr is Ljósbjǫrn's beloved daughter. Ljósbjǫrn is just as protective of her as he is of Rúna. Despite wanting her to live without worry, he is considering the idea of teaching her combat so that she can defend herself.
+Kjalvǫr is Ljósbjǫrn's beloved daughter. Ljósbjǫrn is just as protective of her as he is of Náttrún. Despite wanting her to live without worry, he is considering the idea of teaching her combat so that she can defend herself.
 
 ### Alfarr
 [*See: Alfarr.md*](Alfarr.md)
@@ -177,7 +177,7 @@ However, he wasn't always ignored. He would often play sword-fighting with his b
 
 One of his happiest moments is from his late teens, when his father first decided to teach him how to hunt deer in the wilderness, along with other things such as spear-throwing. To this day, even the first time going out into the forest with his father is a vivid memory.
 
-Although he was not a flirt, Rúna was his childhood crush and his neighbour. Once, he told his mother about her and was dismissed, leaving him hurt. Because of this, he did not pursue her and actually avoided her until he eventually lost interest.
+Although he was not a flirt, Náttrún was his childhood crush and his neighbour. Once, he told his mother about her and was dismissed, leaving him hurt. Because of this, he did not pursue her and actually avoided her until he eventually lost interest.
 
 Ljósbjǫrn witnessed the moment when his father passed his sword to Úlfnir, the oldest brother in the family. Guðormr, his paternal grandfather, first acquired it after returning from a Viking raid in northern Scotland and passed it down to Aðalgeirr before death. Úlfnir proudly carried his inherited sword in public whenever he could. Ljósbjǫrn envied him because of his inheritance.
 
@@ -195,7 +195,7 @@ Sadly, the people called Ljósbjǫrn a coward and a disgrace for fleeing battle.
 Nowadays, he can only recall vague details about what happened during the Viking raid. For example, he knows that his brother was killed by the raiders but doesn't know exactly how.
 
 ### Marriage
-After marrying Rúna, Ljósbjǫrn had a daughter named Kjalvǫr. Because his wife began to prefer staying at home, he took on the responsibility of selling her craft in the local marketplace.
+After marrying Náttrún, Ljósbjǫrn had a daughter named Kjalvǫr. Because his wife began to prefer staying at home, he took on the responsibility of selling her craft in the local marketplace.
 
 ## Name Translations
 - **Younger Futhark:** ᛚᛁᚢᛋᛒᛁᚬᚱᚾ

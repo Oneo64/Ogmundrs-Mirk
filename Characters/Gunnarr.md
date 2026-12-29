@@ -27,8 +27,8 @@ Gunnarr is a calm yet curious adventurer, fearless despite his youth and will no
 
 However, Gunnarr is somewhat narcissistic and arrogant, thinking he deserves at least some attention wherever he goes. His arrogance shows when he sometimes looks down upon other people. Sometimes, it also shows when he hesitates to apologise for something he accidentally did wrong.
 
-### Rúna & Ljósbjǫrn
-Because of a past unrequited crush, Gunnarr would become awkward in Rúna's presence. He pretends that he never thought about her, as if she was some random woman. To Ljósbjǫrn, he is envious of his love life with her. Despite having a small grudge against the couple, Gunnarr doesn't go out of his way to bother them.
+### Náttrún & Ljósbjǫrn
+Because of a past unrequited crush, Gunnarr would become awkward in Náttrún's presence. He pretends that he never thought about her, as if she was some random woman. To Ljósbjǫrn, he is envious of his love life with her. Despite having a small grudge against the couple, Gunnarr doesn't go out of his way to bother them.
 
 ## Abilities
 ### Physicality
