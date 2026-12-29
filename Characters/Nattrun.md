@@ -2,7 +2,7 @@
 <table align=right><tbody>
 	<tr> <th colspan=2>Náttrún</th> </tr>
 	<tr> <th colspan=2>ᚾᚬᛏᚱᚢᚾ</th> </tr>
-	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Runa/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
+	<tr> <th colspan=2><img src="https://github.com/Oneo64/Ogmundrs-Darkness/blob/main/Art/Runa/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
 	<tr> <td>Aliases</td> <td>Rúna <i>(by Ljósbjǫrn)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>

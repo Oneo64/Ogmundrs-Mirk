@@ -1,5 +1,5 @@
 # Hrafnhamarr
-Hrafnhamarr is a coastal village in eastern Newfoundland. It was established some time around AD 902 as a small farmstead by the Viking explorer Agmundr. He was unfortunately shot and killed by the natives after a dispute, passing the chieftainship to his son, Hallgrímr Agmundsson, who was still in Iceland. In AD 922, Hallgrímr took approximately 50 settlers to Hrafnhamarr.
+Hrafnhamarr is a coastal village in eastern Newfoundland. It was established some time around AD 902 as a small farmstead by the Viking explorer Ǫgmundr. He was unfortunately shot and killed by the natives after a dispute, passing the chieftainship to his son, Hallgrímr Ǫgmundarson, who was still in Iceland. In AD 922, Hallgrímr took approximately 50 settlers to Hrafnhamarr.
 
 There are several buildings in Hrafnhamarr, all made of pine wood and bearing turf roofs. Amongst them is a large hall for community gatherings, and another hall for Hallgrímr's family. Farmlands are cultivated to grow mainly barley. The coast itself is a rocky bay with hills inland, surrounded by a dark pine forest. A river flows downhill from the forest to the ocean, marking the boundary between the village and a grassy meadow.
 

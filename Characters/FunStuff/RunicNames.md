@@ -2,7 +2,6 @@
 <table align=right><tbody>
 	<tr> <th>English</th> <th>Younger Futhark</th> <th>Elder Futhark</th> <th>Literal Meaning</th> </tr>
 	<tr> <td>Aðalgeirr</td> <td>ᛅᚦᛅᛚᚴᛅᛁᚱ</td> <td>ᚨᚦᚨᛚᚷᛖᛁᚱ</td> <td>Noble Spear</td> </tr>
-	<tr> <td>Agmundr the Terrible</td> <td>ᛅᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛁᚾ</td> <td>ᚨᚷᛗᚢᚾᛞᚱ᛫ᚹᚨᛊᚲᚨᛈᚨᚦᛁᚾ</td> <td>Protection of Awe</td> </tr>
 	<tr> <td>Alfarr</td> <td>ᛅᛚᚠᛅᚱ</td> <td>ᚨᛚᚠᚨᚱ</td> <td>Elven Army</td> </tr>
 	<tr> <td>Brandingi</td> <td>ᛒᚱᚬᚾᛏᛁᚴᛁ</td> <td>ᛒᚱᚨᚾᛞᛁᛜᚷᛁ</td> <td>Fireling</td> </tr>
 	<tr> <td>Dagnir</td> <td>ᛏᛅᚴᚾᛁᚱ</td> <td>ᛞᚨᚷᚾᛁᚱ</td> <td>The One with the Daylight</td> </tr>
@@ -33,5 +32,6 @@
 	<tr> <td>Þjóstarr English-helm</td> <td>ᚦᛁᚢᛋᛏᛅᚱ᛫ᛁᚾᛋᚴᚼᛁᛅᛚᛘᛦ</td> <td>ᚦᛃᛟᛊᛏᚨᚱ᛫ᛖᚾᛊᚲᚺᛃᚨᛚᛗᚱ</td> <td>Army of Anger</td> </tr>
 	<tr> <td>Þórný</td> <td>ᚦᚢᚱᚾᚢ</td> <td>ᚦᛟᚱᚾᚢ</td> <td>New Thor</td> </tr>
 	<tr> <td>Æskell</td> <td>ᛅᛋᚴᛁᛚ</td> <td>ᛇᛊᚲᛖᛚ</td> <td>Short form of Ásketill, meaning Helmet of the Gods</td> </tr>
+	<tr> <td>Ǫgmundr the Woe-shaper</td> <td>ᚬᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛁᚾ</td> <td>ᛟᚷᛗᚢᚾᛞᚱ᛫ᚹᚨᛊᚲᚨᛈᚨᚦᛁᚾ</td> <td>Protection of Awe</td> </tr>
 	<tr> <td>Ørólfr</td> <td>ᚢᚱᚢᛚᚠᛦ</td> <td>ᚢᚱᛟᛚᚠᚱ</td> <td>Mad Wolf</td> </tr>
 </tbody></table>

@@ -8,4 +8,4 @@ To prevent someone from becoming a draugr after they die, the body should be pro
 There are many ways a draugr can be destroyed, but the most common methods are burning the corpse, destroying their head, or decapitating them and placing the head between their groin.
 
 ## Notable draugar
-- **Agmundr:** Killed by tribal arrows; cleaved in the head by Ljósbjǫrn's axe, then burned by him, Alfarr, and Sága.
+- **Ǫgmundr:** Killed by tribal arrows; cleaved in the head by Ljósbjǫrn's axe, then burned by him, Alfarr, and Sága.

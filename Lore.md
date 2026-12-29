@@ -1,10 +1,10 @@
 # Lore
-**WARNING:** The following text is outdated! Please refer to [this file](https://github.com/Oneo64/The-Mirk-of-Agmundr-Story/blob/main/ThirdDraft/Plot.md) for future referencing.
+**WARNING:** The following text is outdated! Please refer to [this file](https://github.com/Oneo64/Ogmundrs-Darkness-Story/blob/main/ThirdDraft/Plot.md) for future referencing.
 
-I will try to explain the lore with equal attention and importance for each character, so hopefully no one overshadows the others. Disclaimer: This file may not be 100% accurate, but it should convey all the main turning points and events of the story. Please refer to [this file](https://github.com/Oneo64/The-Mirk-of-Agmundr-Story/blob/main/SecondDraft/Plot.md) to see the full version.
+I will try to explain the lore with equal attention and importance for each character, so hopefully no one overshadows the others. Disclaimer: This file may not be 100% accurate, but it should convey all the main turning points and events of the story. Please refer to [this file](https://github.com/Oneo64/Ogmundrs-Darkness-Story/blob/main/SecondDraft/Plot.md) to see the full version.
 
 ## About 20 years ago
-Agmundr sails to Newfoundland and establishes Hrafnhamarr, a small coastal farmstead next to an expansive pine forest. Later, he is killed by trolls who shoot an arrow into his chest.
+Ǫgmundr sails to Newfoundland and establishes Hrafnhamarr, a small coastal farmstead next to an expansive pine forest. Later, he is killed by trolls who shoot an arrow into his chest.
 
 ## One year ago
 Norwegian Vikings raid Álhringr at night. Úlfnir, Ljósbjǫrn, and Alfarr all go outside to fight off the invaders. Mjaðveig wants Aðalgeirr to seek safety, but he remains to defend their possessions.
@@ -27,7 +27,7 @@ Hallgrímr gathers a group of people and sends Valgerðr door-to-door to recruit
 ## Part A: Arriving in Newfoundland
 In AD 942, Hallgrímr brings about 50 people from Álhringr to settle in Hrafnhamarr. The travellers include Alfarr, Ingólfr, Ljósbjǫrn, Rúna, Valgerðr, etc. They begin to build new houses.
 
-Hallgrímr organises a small expedition party of Ingólfr, Valgerðr, Ljósbjǫrn, Alfarr, and Rúna, and stays behind to oversee their farms. The five travel out into the forest and encounter Agmundr's tomb. Alfarr finds a bronze goblet on the ground and picks it up, disturbing Agmundr's rest.
+Hallgrímr organises a small expedition party of Ingólfr, Valgerðr, Ljósbjǫrn, Alfarr, and Rúna, and stays behind to oversee their farms. The five travel out into the forest and encounter Ǫgmundr's tomb. Alfarr finds a bronze goblet on the ground and picks it up, disturbing Ǫgmundr's rest.
 
 After dark, Hlǫkkný senses something is wrong and preaches to Hallgrímr. Ljósbjǫrn and Alfarr eavesdrop on the commotion.
 
@@ -59,13 +59,13 @@ After surviving in the forest for a day and a half, Ljósbjǫrn finds his way ba
 That night, the settlers perform a ritual and social gathering for Thor in celebration of their victory against the trolls. Rúna makes runesticks for herself, Alfarr, and Ljósbjǫrn, but makes Ljósbjǫrn's runestick out of juniper. After the celebration ends, Rúna asks Ljósbjǫrn if he wants to stargaze with her, but he declines, saying he will be busy. She is heartbroken.
 
 ## Part C: Endgame
-Ljósbjǫrn cannot sleep (insomnia), so he's awake in the middle of the night sharpening his axe. He hears something strange outside and finds a goat in his enclosure, which is actually Agmundr looking for the goblet in disguise. The goat looks uncanny, so Ljósbjǫrn chases it away because he thinks it's haunted. When he loses the goat and is walking back home, Agmundr transforms back and tries to kill Ljósbjǫrn. Agmundr is twice as strong as a human, so it knocks Ljósbjǫrn to his feet and is about to kill him.
+Ljósbjǫrn cannot sleep (insomnia), so he's awake in the middle of the night sharpening his axe. He hears something strange outside and finds a goat in his enclosure, which is actually Ǫgmundr looking for the goblet in disguise. The goat looks uncanny, so Ljósbjǫrn chases it away because he thinks it's haunted. When he loses the goat and is walking back home, Ǫgmundr transforms back and tries to kill Ljósbjǫrn. Ǫgmundr is twice as strong as a human, so it knocks Ljósbjǫrn to his feet and is about to kill him.
 
-Meanwhile, Rúna stargazes as her hobby, so she is also awake. Rúna sees the fight and takes her spear. She sneaks behind Agmundr and strikes its neck. Agmundr doesn't feel pain and turns around. It breaks her spear by gripping it tightly, and then slashes her. Rúna falls to the ground unconscious and bleeds profusely.
+Meanwhile, Rúna stargazes as her hobby, so she is also awake. Rúna sees the fight and takes her spear. She sneaks behind Ǫgmundr and strikes its neck. Ǫgmundr doesn't feel pain and turns around. It breaks her spear by gripping it tightly, and then slashes her. Rúna falls to the ground unconscious and bleeds profusely.
 
-The next day, Rúna is being tended by Ragnhildr. Alfarr, Ljósbjǫrn, and Valgerðr all agree to go to the draugr mound and kill Agmundr. Before Ljósbjǫrn leaves, he looks at Rúna, who is still unconscious and being treated by Ragnhildr, and falls in love with her.
+The next day, Rúna is being tended by Ragnhildr. Alfarr, Ljósbjǫrn, and Valgerðr all agree to go to the draugr mound and kill Ǫgmundr. Before Ljósbjǫrn leaves, he looks at Rúna, who is still unconscious and being treated by Ragnhildr, and falls in love with her.
 
-When the three arrive at the draugr mound, Agmundr attacks them relentlessly. The draugr disarms almost everyone, but when it is about to strike Alfarr down, Alfarr drives his spear into the draugr's stomach. This gives Ljósbjǫrn an opening, and he takes out his chopping axe and buries it into the draugr's head. After that, they burn its remains to ensure it can never return.
+When the three arrive at the draugr mound, Ǫgmundr attacks them relentlessly. The draugr disarms almost everyone, but when it is about to strike Alfarr down, Alfarr drives his spear into the draugr's stomach. This gives Ljósbjǫrn an opening, and he takes out his chopping axe and buries it into the draugr's head. After that, they burn its remains to ensure it can never return.
 
 Meanwhile, Ingólfr has launched a second attack on Hrafnhamarr and succeeds. He captures Hallgrímr and is planning to behead him, and has turned everyone who wasn't a fighter into his servant, including Hrafnhildr, Brandingi, and Stafnir. As he is giving a speech, the three return and discover this.
 
