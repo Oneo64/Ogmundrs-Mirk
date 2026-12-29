@@ -1,7 +1,7 @@
 # Ǫgmundr the Woe-shaper
 <table><tbody>
 	<tr> <th colspan=2>Ǫgmundr váskapaðinn</th> </tr>
-	<tr> <th colspan=2>ᛅᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛁᚾ</th> </tr>
+	<tr> <th colspan=2>ᚬᚴᛘᚢᚾᛏᛦ᛫ᚢᚬᛋᚴᛅᛒᛅᚦᛁᚾ</th> </tr>
 	<tr> <td>Alignment</td> <td>Chaotic Neutral</td> </tr>
 	<tr> <td>Occupation</td> <td>Revenant</td> </tr>
 	<tr> <td>Cause of death</td> <td>Struck by an arrow<br>Cleaved in the head by Ljósbjǫrn using an axe</td> </tr>
