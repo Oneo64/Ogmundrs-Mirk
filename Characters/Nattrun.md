@@ -137,15 +137,17 @@ On the day Hallgrímr announced his plan of settlement, Náttrún's father thoug
 After marrying her husband, Náttrún had a daughter named Kjalvǫr and couldn't stay in business while in labour. She began to prefer staying at home and taking care of their daughter, handing the responsibility to her husband.
 
 ## Name Translations
-- **Younger Futhark:** ᚱᚢᚾᛅ
-- **English, Danish, Norwegian, Swedish, German:** Runa
-- **Latin:** Rūna
-- **Greek:** Ρούνα
-- **Russian:** Руна
-- **Traditional Chinese:** 魯娜
-- **Simplified Chinese:** 鲁娜
-- **Korean:** 루나
-- **Japanese:** ルーナ
+- **Younger Futhark:** ᚾᚬᛏᚱᚢᚾ
+- **English, Norwegian, Swedish:** Nattrun
+- **Danish:** Natrun
+- **German:** Nachtrun
+- **Latin:** Noxrūna
+- **Greek:** Νατρούνα
+- **Russian:** Ночьруна
+- **Traditional Chinese:** 納特倫
+- **Simplified Chinese:** 纳特伦
+- **Korean:** 나트룬
+- **Japanese:** ナットルーン
 
 ## Trivia
 - Náttrún's name comes from [nátt](https://en.wiktionary.org/wiki/nátt#Old_Norse) *("night")* + [rún](https://en.wiktionary.org/wiki/rún#Old_Norse) *("secret, rune")*.
