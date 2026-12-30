@@ -202,7 +202,7 @@ After marrying Náttrún, Ljósbjǫrn had a daughter named Kjalvǫr. Because his
 - **English:** Ljosbjorn
 - **Danish, Norwegian:** Lysbjørn
 - **Swedish:** Ljusbjörn
-- **German:** Ljosbjörn/Ljosbjoern
+- **German:** Ljosbjörn
 - **Latin:** Liusbiurn/Liusbiœrn
 - **Greek:** Λιοσμπιορν
 - **Russian:** Лёсбёрн
