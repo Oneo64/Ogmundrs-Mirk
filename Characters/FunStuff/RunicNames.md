@@ -16,7 +16,7 @@
 	<tr> <td>Ingólfr the Trollman</td> <td>ᛁᚴᚢᛚᚠᛦ᛫ᛁᚾ᛫ᛏᚱᚬᛚᛘᛅᚦᛦ</td> <td>ᛁᛜᚷᛟᛚᚠᚱ᛫ᛁᚾ᛫ᛏᚱᛟᛚᛗᚨᚦᚱ</td> <td>Wolf of Yngvi</td> </tr>
 	<tr> <td>Kjalvǫr</td> <td>ᚴᛁᛅᛚᚢᚬᚱ</td> <td>ᚲᛃᚨᛚᚹᛟᚱ</td> <td>Keel of the Spring</td> </tr>
 	<tr> <td>Kolbrandr</td> <td>ᚴᚢᛚᛒᚱᚬᚾᛏᛦ</td> <td>ᚲᛟᛚᛒᚱᚨᚾᛞᚱ</td> <td>Coal Fire</td> </tr>
-	<tr> <td>Ljósbjǫrn the Survivor</td> <td>ᛚᛁᚢᛋᛒᛁᚬᚱᚾ᛫ᛁᚾ᛫ᛚᛁᚠᚬᚾᛏᛁ</td> <td>ᛚᛃᛟᛊᛒᛃᚨᚱᚾ᛫ᛁᚾ᛫ᛚᛁᚠᚨᚾᛞᛁ</td> <td>Light Bear</td> </tr>
+	<tr> <td>Ljósbjǫrn the Survivor</td> <td>ᛚᛁᚢᛋᛒᛁᚬᚱᚾ᛫ᛁᚾ᛫ᛚᛁᚠᚬᚾᛏᛁ</td> <td>ᛚᛃᛟᛊᛒᛃᛟᚱᚾ᛫ᛁᚾ᛫ᛚᛁᚠᚨᚾᛞᛁ</td> <td>Light Bear</td> </tr>
 	<tr> <td>Mjaðveig</td> <td>ᛘᛁᛅᚦᚢᛅᛁᚴ</td> <td>ᛗᛃᚨᚦᚹᛖᛁᚷ</td> <td>Mead Strength</td> </tr>
 	<tr> <td>Myndill</td> <td>ᛘᚢᚾᛏᛁᛚ</td> <td>ᛗᚢᚾᛞᛁᛚ</td> <td>Possibly a diminuitive form for names ending in -mundr</td> </tr>
 	<tr> <td>Náttrún</td> <td>ᚾᚬᛏᚱᚢᚾ</td> <td>ᚾᚨᛏᚱᚢᚾ</td> <td>Night Rune</td> </tr>
