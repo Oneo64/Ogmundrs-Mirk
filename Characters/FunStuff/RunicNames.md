@@ -22,7 +22,7 @@
 	<tr> <td>Náttrún</td> <td>ᚾᚬᛏᚱᚢᚾ</td> <td>ᚾᚨᛏᚱᚢᚾ</td> <td>Night Rune</td> </tr>
 	<tr> <td>Njáll</td> <td>ᚾᛁᚬᛚ</td> <td>ᚾᛃᚨᛚ</td> <td>Comes from Old Irish Níall</td> </tr>
 	<tr> <td>Ragnhildr the Half-giant</td> <td>ᚱᛅᚴᚾᚼᛁᛚᛏᛦ᛫ᛁᚾ᛫ᚼᛅᛚᚠᚴᚢᚴᚱ</td> <td>ᚱᚨᚷᚾᚺᛁᛚᛞᚱ᛫ᛁᚾ᛫ᚺᚨᛚᚠᚷᚢᚷᚱ</td> <td>Battle Counsel</td> </tr>
-	<tr> <td>Randúlfr</td> <td>ᚱᚬᚾᛏᚢᛚᚠᛦ</td> <td>ᚱᚨᚾᛞᚢᛚᚠᚱ</td> <td>Shield Rim's Wolf</td> </tr>
+	<tr> <td>Rǫndólfr</td> <td>ᚱᚬᚾᛏᚢᛚᚠᛦ</td> <td>ᚱᛟᚾᛞᛟᛚᚠᚱ</td> <td>Shield Rim's Wolf</td> </tr>
 	<tr> <td>Stafinir</td> <td>ᛋᛏᛅᚠᛁᚾᛁᚱ</td> <td>ᛊᛏᚨᚠᛁᚾᛁᚱ</td> <td>The One with the Staves</td> </tr>
 	<tr> <td>Úlfnir</td> <td>ᚢᛚᚠᚾᛁᚱ</td> <td>ᚢᛚᚠᚾᛁᚱ</td> <td>The Wolfish One</td> </tr>
 	<tr> <td>Unnþóra</td> <td>ᚢᚾᚦᚢᚱᛅ</td> <td>ᚢᚾᚦᛟᚱᚨ</td> <td>Feminine form of Unnþórr, meaning Wave Thor</td> </tr>

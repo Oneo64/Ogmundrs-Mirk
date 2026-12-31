@@ -20,7 +20,7 @@ Ljósbjǫrn is watching as Úlfnir dies. He is stunned and cannot react. Two att
 The warrior knocks Ljósbjǫrn down and is going to kill him, but Alfarr interrupts and delays the attack. Ljósbjǫrn quickly scrambles to his feet, flees into the forest whilst wounded and defenceless, and doesn't come out until the next morning.
 
 ## Before the main story
-Hallgrímr receives the news that Hrafnhamarr is ready for settlement. Randúlfr fears the village will start losing people, so he begins rallying warriors with the promise of battle and good equipment.
+Hallgrímr receives the news that Hrafnhamarr is ready for settlement. Rǫndólfr fears the village will start losing people, so he begins rallying warriors with the promise of battle and good equipment.
 
 Hallgrímr gathers a group of people and sends Valgerðr door-to-door to recruit more settlers, since she is more likely to convince people. Valgerðr delivers the message to Aðalgeirr, who then tells his last two living sons. Alfarr instantly agrees, while Ljósbjǫrn only agrees to escape war.
 
