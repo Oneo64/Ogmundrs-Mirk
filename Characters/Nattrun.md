@@ -26,7 +26,7 @@
 Náttrún is an artisan who carves wooden ornamentation. She is also a farmer and a herbalist. She was a settler who travelled to Newfoundland under Hallgrímr's command and was once a merchant.
 
 ## Appearance
-Náttrún is a young woman with long wavy light-brunette hair, green wide-set eyes, freckles that have faded with age, and thin lips that are lightly curved. Her face often carries a soft and open expression when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
+Náttrún is a young woman with long wavy light-brunette hair, freckles that have faded with age, and thin lips that are lightly curved. She has wide-set, pale green eyes further highlighted by a bit of kohl at the outer corners. Her face often carries a soft, open, and attentive expression when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
 
 Casually, Náttrún wears a blue tunic dress with red edges, some shoes, and a Mjǫllnir amulet. She carries a small knife on her belt and a pouch of random herbal stuff like leaves, petals, and sticks. When she is outside in the cold, she puts on a dull, frayed cloak fastened with two brooches.
 
@@ -123,7 +123,7 @@ Despite the image of a mellow girl, Náttrún is absolutely fine and accustomed 
 ## Lore
 Náttrún was an only child born to a merchant and artisan family in AD 920. Njáll, her father, was a fisherman and a merchant; her mother, Þórný, was a Danish woodcarver. They were successful and well-respected in the market, owning several valuable assets, including cattle, chickens, and a boat. She had a relatively sheltered upbringing with overprotective parents who would never allow her near other people. As a result, she spent most of her childhood alone and became a timid person.
 
-During her teenage years, Náttrún learned how to carve wood from her mother and first made simple spoons, bowls, and runesticks. She picked up herbalism as a hobby with the amount of time she spent in the forest. When she first set up her booth in the local market, she would receive a lot of criticism on the perfection of her own makings. Gradually, she started to worry about her failure and eventually stopped trying to sell them.
+During her teenage years, Náttrún learned how to carve wood from her mother and first made simple spoons, bowls, and runesticks. She picked up herbalism as a hobby with the amount of time she spent in the forest. When she first set up her booth in the local market, she would receive a lot of criticism about the perfection of her own makings. Gradually, she started to worry about her failure and eventually stopped trying to sell them.
 
 One night, Náttrún woke up to a devastating Viking raid. Njáll hurriedly ushered her and Þórný to flee inland towards the community hall, where they would be safe. But when they arrived, she realised that her father wasn't there. Assuming the worst, she had no choice but to stay and hope the raiders would leave quickly.
 
