@@ -26,7 +26,7 @@
 Ljósbjǫrn the Survivor is a merchant in Hrafnhamarr who sells wooden ornamentation in the local market. He is a farmer, a hunter, and a retired warrior who spends his spare time felling trees, making firewood, and hunting deer. Also, he was one of the settlers of his village and arrived with Hallgrímr.
 
 ## Appearance
-Ljósbjǫrn is a weathered man with long wavy dark blond hair, a short scruffy beard, and pale skin. His pale blue eyes are downturned and hooded, making him look constantly sleep-deprived. He has a lean body softened by some fat, and he stands at a height of 5'9".
+Ljósbjǫrn is a weathered man with long wavy dark blond hair, a short scruffy beard, and pale skin. His pale blue eyes are downturned and hooded, making him look constantly sleep-deprived. He has a sturdy physique and stands at a height of 5'9".
 
 Ljósbjǫrn is often seen wearing a brown woollen cloak, a simple blue tunic, a baldric holding a sword and scabbard, a pair of trousers with leg wraps, some leather boots, and a Mjǫllnir necklace. For combat and travelling, he has a spear and a shield.
 
