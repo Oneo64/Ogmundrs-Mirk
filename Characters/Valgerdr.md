@@ -29,7 +29,7 @@ Valgerðr's usual equipment is a nasal helmet, a kite shield, and a baldric scab
 ## Personality
 Like her father, Valgerðr is an adventurous and ambitious explorer, wanting to be independent without others' approval. However, she can become a little hard to deal with, especially when she defends things that she believes in. Not only that, she is reckless in her own independence as she tries to achieve them through careless decisions.
 
-Outside of adventure and fighting, Valgerðr likes to tell stories to her friends and companions, especially heroic sagas that she's read or heard before. Her favourite types of sagas are those where the protagonist goes on a journey and experiences the wonders and horrors of the world outside of his home village. *(For example, I think she would fangirl over The Hobbit / LotR if that story existed in her time.)*
+Outside of adventure and fighting, Valgerðr likes to tell stories to her friends and companions, especially heroic sagas that she's read or heard before. Her favourite types of sagas are those where the protagonist goes on a journey and experiences the wonders and horrors of the world outside of his home village.
 
 Valgerðr's favourite colour is red, which is reflected in her choice of clothing dye and shield paint.
 
