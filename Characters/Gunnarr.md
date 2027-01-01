@@ -20,7 +20,7 @@
 Gunnarr the Generous is an explorer from a wealthy family.
 
 ## Appearance
-Gunnarr is a strikingly handsome man with long, golden-blond hair and bright blue eyes. He has an angular jawline and high cheekbones. In combat, he wears a spectacle helmet and a maille shirt and wields a spear.
+Gunnarr is a strikingly handsome man with long flaxen hair, bright blue eyes, and an angular jawline. In combat, he wears a spectacle helmet and a maille shirt and wields a spear.
 
 ## Personality
 Gunnarr is a calm yet curious adventurer, fearless despite his youth and will not back down in the face of danger. He is respectful even to people who have wronged him and actively tries to uphold justice no matter the circumstances, earning him a mixed reputation from other people who think he's either a kind or gullible person.
