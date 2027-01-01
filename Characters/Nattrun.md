@@ -28,7 +28,7 @@ Náttrún is an artisan who carves wooden ornamentation. She is also a farmer an
 ## Appearance
 Náttrún is an attractive young woman with long wavy light-brunette hair, freckles that have faded with age, and thin lips that are lightly curved. She has wide-set, pale green eyes further highlighted by a bit of kohl at the outer corners. Her expression is often open and attentive when relaxed. She has a soft athletic physique and stands at a height of 5'3".
 
-Casually, Náttrún wears a blue tunic dress with red edges, some shoes, and a Mjǫllnir amulet. She carries a small knife on her belt and a pouch of random herbal stuff like leaves, petals, and sticks. When she is outside in the cold, she puts on a dull, frayed cloak fastened with two brooches.
+Casually, Náttrún wears a blue tunic dress with red edges, some shoes, and a Mjǫllnir amulet. She carries a small knife on her belt and a pouch of random herbal stuff like leaves, petals, and sticks. When she is outside in the cold, she puts on a dull frayed cloak fastened by two brooches.
 
 ### Scar
 Náttrún has a long, gnarly scar across her back after being slashed by a draugr. Although she has mostly recovered, she would still flinch if someone touched it.
