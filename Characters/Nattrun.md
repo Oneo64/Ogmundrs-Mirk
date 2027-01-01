@@ -56,7 +56,7 @@ Náttrún speaks informally and doesn't talk much, usually hesitating on the fir
 ### Ljósbjǫrn
 [*See: Ljósbjǫrn.md*](Ljosbjorn.md)
 
-Náttrún loves Ljósbjǫrn very much and feels like he is one of the only people she can be truly open with. She has a bold side only to him, becoming more playful by teasing and chiding him for his behaviour, and sneakily trying on equipment whenever he isn't around. Because of her perfectionism, she also has an unusually caring/considerate side since she is always making sure nothing makes him uncomfortable.
+Náttrún loves Ljósbjǫrn very much and feels like he is one of the only people she can be emotionally open with. She has a bold side only to him, becoming more playful by teasing and chiding him for his behaviour, and sneakily trying on equipment whenever he isn't around. Because of her perfectionism, she also has an unusually caring/considerate side since she is always making sure nothing makes him uncomfortable.
 
 Sometimes, Náttrún gets frustrated with some of Ljósbjǫrn's tendencies, especially his stubbornness and protectiveness. Although they used to feel suffocating to her because of her upbringing, she has slowly grown to enjoy them. One particular endearment is that she likes to call him a "big puppy" whenever he is being persistent.
 
