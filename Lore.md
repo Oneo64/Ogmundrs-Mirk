@@ -1,5 +1,5 @@
 # Lore
-**WARNING:** The following text is outdated! Please refer to [this file](https://github.com/Oneo64/Ogmundrs-Mirk-Story/blob/main/ThirdDraft/Plot.md) for future referencing.
+**WARNING:** The following text is outdated! Please refer to [this file](https://github.com/Oneo64/Ogmundrs-Mirk-Story/blob/main/FourthDraft/Plot.md) for future reference. Remember that the fourth draft is NOT finished; however, the "Changes & plans" section should tell you generally what has changed.
 
 I will try to explain the lore with equal attention and importance for each character, so hopefully no one overshadows the others. Disclaimer: This file may not be 100% accurate, but it should convey all the main turning points and events of the story. Please refer to [this file](https://github.com/Oneo64/Ogmundrs-Mirk-Story/blob/main/SecondDraft/Plot.md) to see the full version.
 
