@@ -34,9 +34,11 @@ Casually, Náttrún wears a blue tunic dress with red edges, some shoes, and a M
 Náttrún has a long, gnarly scar across her back after being slashed by a draugr. Although she has mostly recovered, she can still feel it and would flinch if someone touched it.
 
 ## Personality
-Náttrún is generally shy, dislikes the company of strangers, and gets easily flustered in bad situations. Despite this, she is not as reserved as most people would expect, and usually avoids conflict through negotiation and verbal confrontation. She is also very brave and self-sacrificing, willing to put herself in danger to save her loved ones.
+Náttrún is generally shy, dislikes the company of strangers, and gets easily flustered in bad situations. Despite this, she is not as reserved as most people would expect, and usually avoids conflict through negotiation and verbal confrontation. Although she is curious about the unknown and loves listening to stories, she is also extremely respectful of privacy and would avoid eavesdropping or investigating others.
 
-Náttrún is absent-minded and would space out whenever she isn't doing anything or listening to anyone. She is perfectionistic, always fretting over whether she did anything wrong and getting urges to correct people. When she gets protective, her bravery becomes arrogant and reckless.
+However, Náttrún is absent-minded and would space out whenever she isn't doing anything or listening to anyone. She is perfectionistic, always fretting over whether she did anything wrong.
+
+Underneath her nervousness, Náttrún is actually very brave and self-sacrificing, arrogantly and recklessly putting herself in danger to save her loved ones. Moreover, she can become outspoken, standing up for her own personal freedom and getting urges to correct people.
 
 Because of the scar on her back, Náttrún is hesitant to turn her back on strangers and acquaintances and is hesitant to tell anyone about it, afraid they might notice it and fuss over it.
 
