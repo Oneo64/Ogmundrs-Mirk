@@ -22,9 +22,9 @@
 Valgerðr is an aspiring shieldmaiden, explorer, and settler, and the sole daughter of Hallgrímr.
 
 ## Appearance
-Valgerðr has shoulder-length wavy black hair, upturned hazel eyes, and thin eyebrows, and she stands at 5'5" tall with a straight, lean figure. Instead of a dress, she wears a brown cloak, a deep red tunic, a pair of shoes, and a necklace of a strange-looking pebble she found near the river, although she still keeps a deep red dress with brown embroidery in her storage, which she doesn't wear as often.
+Valgerðr is a tall young woman with a boxy build, raven-black hair, upturned hazel eyes, and thin eyebrows. Instead of a dress, she wears a deep red tunic with embroidery, a pair of shoes, and a necklace of a strange-looking pebble she found near the river. She still keeps a deep red dress in her storage, which she doesn't wear as often.
 
-When she is training or travelling, Valgerðr carries her nasal helmet, kite shield, and baldric scabbard. Her shield is painted red.
+Valgerðr's usual equipment is a nasal helmet, a kite shield, and a baldric scabbard. Her shield is painted red with a white valknut surrounding the shield boss.
 
 ## Personality
 Like her father, Valgerðr is an adventurous and ambitious explorer, wanting to be independent without others' approval. However, she can become a little hard to deal with, especially when she defends things that she believes in. Not only that, she is reckless in her own independence as she tries to achieve them through careless decisions.
