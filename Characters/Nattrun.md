@@ -31,7 +31,7 @@ Náttrún is a young woman with long wavy light-brunette hair, freckles that hav
 Casually, Náttrún wears a blue tunic dress with red edges, some shoes, and a Mjǫllnir amulet. She carries a small knife on her belt and a pouch of random herbal stuff like leaves, petals, and sticks. When the weather coldens, she puts on a dull frayed cloak fastened by two brooches.
 
 ### Scar
-Náttrún has a long, gnarly scar across her back after being slashed by a draugr. Although she has mostly recovered, she would still flinch if someone touched it.
+Náttrún has a long, gnarly scar across her back after being slashed by a draugr. Although she has mostly recovered, she still flinches whenever something/someone touches her scar.
 
 ## Personality
 Náttrún is generally shy, dislikes the company of strangers, and gets easily flustered in bad situations. Despite this, she is not as reserved as most people would expect, and usually avoids conflict through negotiation and verbal confrontation. Although she is curious about the unknown and loves listening to stories, she is also extremely respectful of privacy and would avoid eavesdropping or investigating others.
