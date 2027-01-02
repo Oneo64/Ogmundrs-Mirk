@@ -105,20 +105,12 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 Úlfnir is Ljósbjǫrn's late eldest brother who was slain in battle. He doesn't like to talk about him.
 
 ### Example dialogues
-#### Main story
-- "Vér erum í nánd."
-- "Þat fellr!"
-- "Ek þarf smá stund."
-- "Skóg... skógrinn...?"
-- "Hvat vánarðu at finna í þeim skógi...?"
-- "Vit skulu hitta við Hallgrím."
-- "Hǫfðingi minn, em... em ek ateins bóndi. Hví valdirðu mik?"
-- "Þarftu hjalp?"
-
 #### Normal
 - "Já?" *(Responding when someone calls him.)*
 - "Þat var, uh, slagsmál." *(Explaining what happened earlier.)*
 - "Ek... ek veit eigi. Mér finnsk at hafa... uh... pottrétt." *(Ordering his food in a tavern.)*
+- "Þarftu hjalp?"
+- "Vér erum í nánd."
 - "Já, hǫfðingi minn."
 - "Ver þú eigi fáránlig."
 - "Þat er sagt at þau trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þau at berjask við oss."
@@ -128,23 +120,21 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 - "Hvat... gerir... þú...?"
 
 #### Confused
-- "Hvat...? Hvat gerðisk?"
+- "Hvat... hvat gerðisk?"
 - "Hvat gerirðu í helvíti?!"
 
 #### Angry
-- "Halfvítin svín..." *(Insulting his attackers after getting into a bar fight.)*
+- "Heimskr hundr!" *(Insulting an attacking wolf.)*
 - "Bragða þetta járn!" *(A battlecry which he shouts as he swings a sword.)*
 - "Ef vilja þeir bardaga við okkr, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
-- "Ver þú fjarr!"
 - "Hvat er þetta?!"
 - "Ek skal taka á hánum bráðum."
 
 #### Emotional
 - "Elskan, ek... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
-- "Elskan, ek... ek varð at verja mik frá einhverjum mǫnnum." *(Explaining his bruises.)*
-- "Þér líðr varmliga..."
+- "Ek varð at verja mik frá einhverjum mǫnnum." *(Explaining his bruises.)*
 - "Þú ert fǫgr þó í því. Finnsk mér."
-- "Fyrirgefa mér... þat er... þat er... neitt. Ek... ek ateins verð svána stundum."
+- "Fyrirgef mér, þat er... þat er neitt."
 
 ## Abilities
 ### Physicality
