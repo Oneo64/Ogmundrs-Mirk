@@ -130,6 +130,7 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 - "Bragða þetta járn!" *(A battlecry which he shouts as he swings a sword.)*
 - "Ek fyrirstend! Ok eigi mun ek verða iðjulauss þegar er kona mín undir árás! Ef vilja þeir bardaga við okkr, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
 - "Hvat er þetta?!"
+- "Hætt! Hvar býrðu at gera?!"
 - "Ek skal taka á hánum bráðum."
 
 #### Emotional
