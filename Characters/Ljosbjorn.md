@@ -134,7 +134,7 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 - "Hvat býzk við at gera?! Þú knættir deyja!"
 
 #### Angry 2
-- "Þegið í hel! Þér spottið mik þegar fela yðr á bǫkunum skjaldanna, heigull! Skǫmm til þín! Ok með þik, dirfðisk at flýja eptir einum meiðslum! Ek reyni at berjask fyrir líf yður ok þetta er hvat sem ek fæ í staðinn! Ef var þetta eigi— nei, þú skalt þegja ok hlusta á mér! Ef var þetta eigi hjá mér, mynduð ér ǫll falla! Ef... ef var þetta hvat ek fékk, mynda ek skera úlnliði mína endr fyrir lǫngu!" *(Losing his shit over minor scrutiny and not backing down when someone tries calming him.)*
+- "Þegið í hel! Þér spottið mik þegar fela yðr á bǫkunum skjaldanna, heigull! Skǫmm til þín! Ok með þik, dirfðisk at flýja eptir einum meiðslum! Ek reyni at berjask fyrir líf yður ok þetta er hvat sem ek fæ í staðinn! Ef var þetta eigi—nei, þú skalt þegja ok hlusta á mér! Ef var þetta eigi hjá mér, mynduð ér ǫll falla! Ef... ef var þetta hvat ek fékk, mynda ek skera úlnliði mína endr fyrir lǫngu!" *(Losing his shit over minor scrutiny and not backing down when someone tries to stop him.)*
 
 #### Emotional
 - "Elskan, ek... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*

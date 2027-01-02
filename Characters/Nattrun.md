@@ -85,7 +85,7 @@ Because of Gunnarr's past crush on Náttrún, she would become awkward in his pr
 
 #### Flustered
 - "Mín hrók!" *(Her reaction to her dress being stained by a spilled drink.)*
-- "Ek... nei, ek bjósk eigi-" *(I... no, I didn't mean to—)*
+- "Ek... nei, ek bjósk eigi—" *(I... no, I didn't mean to—)*
 - "Já... um... e-ef þú þurfir mik, skal ek vera þar."
 
 #### Confused
