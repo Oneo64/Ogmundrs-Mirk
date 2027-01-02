@@ -48,11 +48,6 @@ Ljósbjǫrn believes he is confident, fearless, and independent, and he presents
 
 Despite his insecurities, Ljósbjǫrn is responsible and honest when it comes to taking accountability for his actions, usually admitting to things he has done that most people would be afraid to confess.
 
-Ljósbjǫrn has several notable habits:
-- When alone, he likes to use sticks, rocks, and sometimes the end of his spear to draw and fiddle with dirt, then erase them when someone comes over or before he leaves.
-- When frustrated, he quietly uses strong language under his breath, but avoids using extreme insults or belittling.
-- When nervous, he caresses the right side of his neck.
-
 Ljósbjǫrn's favourite food is venison, a meat he will quickly devour if cooked well. His second favourite food is dried, hard bread with the crust because it's chewy. Although he doesn't have a good sense of humour, he finds himself smiling or chuckling to himself at slapstick.
 
 ### Voice
