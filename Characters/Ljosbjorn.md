@@ -113,6 +113,7 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 - "Vér erum í nánd."
 - "Já, hǫfðingi minn."
 - "Ver þú eigi fáránlig."
+- "Þat hljómar hættuligt."
 - "Þat er sagt at þau trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þau at berjask við oss."
 
 #### Flustered
@@ -122,6 +123,7 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 #### Confused
 - "Hvat... hvat gerðisk?"
 - "Hvat gerirðu í helvíti?!"
+- "Árás! Árás! Árás er komin!"
 
 #### Angry
 - "Heimskr hundr!" *(Insulting an attacking wolf.)*
