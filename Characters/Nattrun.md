@@ -70,7 +70,7 @@ Kjalvǫr is Náttrún's beloved daughter. Náttrún currently looks after her an
 ### Gunnarr
 [*See: Gunnarr.md*](Gunnarr.md)
 
-Because of Gunnarr's past crush on Náttrún, she would become awkward in his presence and avoid speaking to him.
+Because of Gunnarr's past crush on Náttrún, she would become awkward in his presence and avoid speaking to him. However, she wouldn't outwardly avoid him out of politeness.
 
 ### Example dialogue
 #### Main story
