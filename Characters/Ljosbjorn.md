@@ -128,9 +128,10 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 #### Angry
 - "Heimskr hundr!" *(Insulting an attacking wolf.)*
 - "Bragða þetta járn!" *(A battlecry which he shouts as he swings a sword.)*
-- "Ek skal taka á hánum bráðum." *(Being threatened.)*
 - "Ek fyrirstend! Ok eigi mun ek verða iðjulauss þegar er kona mín undir árás! Ef vilja þeir bardaga við okkr, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
 - "Hvat er þetta?!"
+- "Ek skal taka á hánum bráðum."
+- "Hvat býrðu at gera?! Þú knættir deyja!"
 
 #### Emotional
 - "Elskan, ek... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
