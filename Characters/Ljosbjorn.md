@@ -122,7 +122,7 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 
 #### Confused
 - "Hvat... hvat gerðisk?"
-- "Hvat gerirðu í helvíti?!"
+- "Hvat gerirðu í helvíti?"
 - "Árás! Árás! Árás er komin!"
 
 #### Angry
@@ -132,6 +132,9 @@ Aðalgeirr is Ljósbjǫrn's father. Although he once looked up to him, Ljósbjǫ
 - "Hvat er þetta?!"
 - "Ek skal taka á hánum bráðum."
 - "Hvat býzk við at gera?! Þú knættir deyja!"
+
+#### Angry 2
+- "Þegið í hel! Þér spottið mik þegar fela yðr á bǫkunum skjaldanna! Skǫmm til þín! Ok með þik, dirfðisk at flýja eptir einum meiðslum! Ek reyni at berjask fyrir líf yður, ok er þetta sem hvat ek fæ í staðinn! Ef var þetta eigi- nei, þú skalt þegja ok hlusta! Ef var þetta eigi hjá mér, munuð ér ǫll falla!" *(Losing his shit over minor scrutiny.)*
 
 #### Emotional
 - "Elskan, ek... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
